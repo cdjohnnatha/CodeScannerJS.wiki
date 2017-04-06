@@ -7,3 +7,11 @@ The Input Reader is a standalone Javascript class where uses patterns of ES5 whi
 **(In this project have all the dependencies, just necessary add them on your project)**
 * [Download jQuery](https://jquery.com/) 
 * [Download Bootstrap](http://getbootstrap.com/)
+
+### Ease of use ###
+* Adding some rules to input field making easy the data handle.
+* Many configuration options
+* Used for get input from readers 
+
+### Ease of Installation ###
+* 
