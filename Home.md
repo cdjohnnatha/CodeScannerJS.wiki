@@ -60,7 +60,7 @@ _allow_input_time = false;
 ```
 ### Methods ###
 
-* ** getInputKey/setInputKey: ** get or set the default Input Field
+* **getInputKey/setInputKey:** get or set the default Input Field
 * getMaxNumbersAllowed/setMaxNumbersAllowed:
 
 ### To Do ###
