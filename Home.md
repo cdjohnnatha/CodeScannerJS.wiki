@@ -14,4 +14,11 @@ The Input Reader is a standalone Javascript class where uses patterns of ES5 whi
 * Used for get input from readers 
 
 ### Ease of Installation ###
-* 
+* In a minimal setup, the keyboard works by including:
+  * jQuery
+  * Bootstrap
+* You can link dependencies on vendors folder or download the most recent mentioned above.
+* Instantiate a new class of InputReader in some jsfile.
+
+### To Do ###
+* Make the code work with to inputs in same html
